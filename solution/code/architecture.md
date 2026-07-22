@@ -74,7 +74,7 @@
    +--------------------+                  +----------------------+
 ```
 
-## Mermaid version (for slides)
+
 
 ```mermaid
 flowchart TB
