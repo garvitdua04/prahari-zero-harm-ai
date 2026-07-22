@@ -1,0 +1,27 @@
+# Python Virtual Environments
+venv/
+env/
+.venv/
+
+# Compiled Python files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment Variables (Never push your secrets!)
+.env
+
+# VS Code / IDE settings
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Large datasets or models (if applicable later)
+*.csv
+*.pt
+*.h5
+
+SLIDES_GUIDE.models
